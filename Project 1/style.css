@@ -1,0 +1,144 @@
+/* 1. Universal Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Page Layout (Flexbox Centering) */
+body {
+  background: linear-gradient(135deg, #52ebff 0%, #e1f5fe 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 3px solid #000000;
+}
+
+/* 3. Card Container */
+.profile-card {
+  background-color: #ff85a9;
+  width: 340px;
+  padding: 35px 25px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  outline: 3px solid #000000;
+}
+
+.profile-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* 4. Profile Photo */
+.profile-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 20%;
+  object-fit: cover;
+  border: 3px solid #222;
+  margin-bottom: 15px;
+}
+
+/* 5. Typography */
+.name {
+  font-size: 1.5rem;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.title {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 6px;
+  
+}
+
+.location {
+  font-size: 0.85rem;
+  color: #000000;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.bio {
+  font-size: 0.9rem;
+  color: #000000;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* 6. Social Links (Flexbox) */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.social-links a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #52ebff;
+  color: #000000;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.25s ease;
+  border: 2px solid #000000;
+}
+
+.social-links a:hover {
+  background-color: #ff85a9;
+  color: #000000;
+  transform: scale(1.1);
+}
+
+/* 7. Buttons (Flexbox) */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-primary {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+}
+
+.btn-primary:hover {
+transform: translateY(-5px) scale(1.06);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #000000;
+  border: 2px solid #000000;
+}
+
+.btn-secondary:hover {
+transform: translateY(-5px) scale(1.06);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
