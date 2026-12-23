@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Spice | Modern Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="#" class="logo">
+      <img src="logo.jpg">
+      <span>Ember &amp; Spice</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="btn-nav">Reserve</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <video class="bg-video" autoplay muted loop playsinline>
+        <source src="background.mp4" type="video/mp4">
+      </video>
+      <div class="hero-content">
+        <h1>Bold Flavors, Fired Fresh Daily</h1>
+        <p>Handcrafted dishes blending classic spices with modern culinary craft.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#contact" class="btn btn-outline">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section (CSS Grid) -->
+    <section id="menu" class="section">
+      <h2 class="section-title">Signature Menu</h2>
+      <p class="section-subtitle">Fresh ingredients, cooked to order</p>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-header">
+            <h3>Smoky Butter Paneer</h3>
+            <span class="price">₹320</span>
+          </div>
+          <p>Char-grilled cottage cheese simmered in a rich tomato, cashew, and kasuri methi gravy.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-header">
+            <h3>Wood-Fired Margherita</h3>
+            <span class="price">₹450</span>
+          </div>
+          <p>Crisp sourdough crust topped with San Marzano sauce, fresh mozzarella, and sweet basil.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-header">
+            <h3>Spicy Chilli Garlic Noodles</h3>
+            <span class="price">₹260</span>
+          </div>
+          <p>Wok-tossed noodles with crisp bell peppers, roasted garlic, and house-made chilli oil.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-header">
+            <h3>Crispy Peri-Peri Fries</h3>
+            <span class="price">₹180</span>
+          </div>
+          <p>Double-fried golden potato strips tossed in tangy peri-peri seasoning with garlic aioli.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-header">
+            <h3>Classic Masala Dosa</h3>
+            <span class="price">₹190</span>
+          </div>
+          <p>Fermented golden crepe filled with spiced potato mash, served with coconut chutney and sambar.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-header">
+            <h3>Biscoff Cheesecake</h3>
+            <span class="price">₹290</span>
+          </div>
+          <p>Velvety baked cheesecake on a spiced cookie crust, topped with warm caramelized spread.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section (Flexbox 2-Column) -->
+    <section id="about" class="section about-bg">
+      <div class="about-container">
+        <div class="about-text">
+          <h2>Our Story</h2>
+          <p>Founded with a simple goal—make comfort food unforgettable—Ember &amp; Spice brings together vibrant local produce, slow-simmered sauces, and a warm dining room where everyone feels at home.</p>
+          <p>Whether you're stopping in for a quick lunch or celebrating with friends over dinner, every plate leaves our kitchen fresh.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-box">
+            <h3>10+</h3>
+            <p>Years Cooking</p>
+          </div>
+          <div class="stat-box">
+            <h3>45+</h3>
+            <p>Signature Dishes</p>
+          </div>
+          <div class="stat-box">
+            <h3>4.8★</h3>
+            <p>Guest Rating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section (CSS Grid) -->
+    <section id="reviews" class="section">
+      <h2 class="section-title">What Guests Say</h2>
+      <p class="section-subtitle">Real feedback from our regulars</p>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"The Smoky Butter Paneer and garlic noodles are unbeatable. Cozy vibe and fast service every single time."</p>
+          <h4>— Aarav S.</h4>
+        </article>
+
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Best sourdough pizza in town, and don't even think about leaving without ordering the Biscoff cheesecake."</p>
+          <h4>— Meera K.</h4>
+        </article>
+
+        <article class="review-card">
+          <p class="stars">★★★★☆</p>
+          <p>"Great spot for weekend dinners. Portions are generous, prices are fair, and the staff is super friendly."</p>
+          <h4>— Rohan D.</h4>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Ember &amp; Spice</h3>
+        <p>Bold flavors, warm hospitality, and fresh ingredients every day.</p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Mon – Fri: 11:00 AM – 11:00 PM</p>
+        <p>Sat – Sun: 10:00 AM – 12:00 AM</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>42 Ring Road, Indore, MP</p>
+        <p>+91 98765 43210</p>
+        <p>hello@emberandspice.com</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Ember &amp; Spice. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
